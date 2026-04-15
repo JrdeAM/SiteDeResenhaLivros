@@ -1,0 +1,19 @@
+<nav class="navbar">
+  <div class="navbar-container">
+
+    <!-- Menu -->
+    <ul class="nav-links" [class.active]="menuOpen">
+      <li><a routerLink="/">Início</a></li>
+      <li><a routerLink="/books">Resenhas</a></li>
+      <li><a routerLink="/about">Sobre</a></li>
+    </ul>
+
+    <!-- Botão mobile -->
+    <div class="menu-toggle" (click)="toggleMenu()">
+      ☰
+    </div>
+
+  </div>
+</nav>
+
+

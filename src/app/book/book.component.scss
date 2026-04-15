@@ -1,0 +1,72 @@
+.book-details {
+  display: flex;
+  gap: 30px;
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+
+  }
+
+  .book-info {
+    flex: 1;
+
+    .book-title {
+      font-size: 28px;
+      margin-bottom: 5px;
+      color: #b46a78;
+      text-align: center;
+    }
+
+    .book-author {
+      font-size: 16px;
+      color: #777;
+      margin-bottom: 15px;
+      text-align: center;
+      margin-top: 0;
+    }
+  }
+
+ .review {
+  font-size: 18px;
+  line-height: 1.8;
+  color: #2b2b2b;
+  text-align: justify;
+}
+
+::ng-deep .review ul { /*::ng-deep - estiliza os filhos da classe review*/
+  list-style: none;
+  margin-left: 0;
+  padding-left: 0;
+  margin-bottom: 16px;
+}
+
+::ng-deep .review li {
+  position: relative;
+  padding-left: 18px;
+  margin-bottom: 6px;
+}
+
+::ng-deep .review li::before {
+  content: "●";
+  position: absolute;
+  left: 0;
+  color: black;
+  font-size: 14px;
+}
+
+::ng-deep .review .titulo-trecho {
+  font-size: 28px;
+  font-weight: 700;
+  margin-top: 32px;
+  margin-bottom: 18px;
+  color: #b46a78;
+  line-height: 1.2;
+  text-align: center;
+}
+
+::ng-deep .review .frase {
+  font-size: 18px;
+  font-style: italic;
+  font-weight: 500;
+  margin-bottom: 10px;
+}

@@ -1,0 +1,44 @@
+.apresentacao {
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+
+  .container {
+    display: grid;
+    max-width: 800px;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  }
+
+  h1 {
+    margin: auto;
+    font-size: 2rem;
+    color: #333;
+  }
+
+  p {
+    font-size: 1rem;
+    line-height: 1.7;
+    margin-bottom: 16px;
+    color: #555;
+    text-align: justify;
+  }
+
+  .final {
+    font-style: italic;
+    color: #777;
+  }
+}
+
+.containeImg {
+  display: flex;
+  img{
+    border-radius: 50%;
+    width: 400px;
+    margin: auto;
+    margin-left: 30px;
+  }
+}
+

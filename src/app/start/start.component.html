@@ -1,0 +1,18 @@
+<div class="container">
+<app-pag-title title="Home"></app-pag-title>
+  <div class="book-list">
+    <div class="book-card" *ngFor="let book of bookList">
+      <img [src]="book.img" alt="{{ book.title }}">
+
+      <div class="book-info">
+        <h2>{{ book.title }}</h2>
+        <p class="author">{{ book.author }}</p>
+        <p class="desc">{{ book.desc }}</p>
+
+        <a [routerLink]="['/book', book.id]" class="btn">
+          Continue Lendo
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
